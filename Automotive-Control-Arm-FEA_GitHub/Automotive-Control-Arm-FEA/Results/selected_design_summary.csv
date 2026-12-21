@@ -1,3 +1,0 @@
-case,thickness_mm,mass_kg,Fx_N,Fy_N,nodes,elements,max_von_mises_MPa,max_displacement_mm,static_yield_factor,reported_min_life_cycles,max_damage_dimensionless,min_fatigue_factor_dimensionless,max_goodman_equiv_alternating_stress_MPa
-longitudinal,12,3.86663422278,12000.0,0.0,98527,21126,104.2940421373031,0.025458648466314612,2.3970688533758717,1000000.0,1.0,1.3921431589023814,58.81440354912158
-lateral,12,3.86663422278,0.0,8000.0,98527,21126,68.40941458289981,0.10835103310878268,3.6544677589229373,1000000.0,1.0,2.1224013998800775,36.952417331764025
