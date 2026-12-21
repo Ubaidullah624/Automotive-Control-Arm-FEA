@@ -1,0 +1,2 @@
+thickness_mm,case,nominal_element_size_mm,material,exact_cad_volume_mm3,mass_kg_at_7850,Fx_N,Fy_N,nodes,elements,peak_deformation,peak_equivalent_stress,reaction_x,reaction_y,reaction_z,reaction_resultant,solution_status
+"18","longitudinal","6.0","Structural Steel","738470.779461","5.79699561877","12000.0","0.0","19509","3642","0.01692683566681687 [mm]","66.482196278044128 [MPa]","-12000.000015577903 [N]","1.7714359621834319E-05 [N]","-1.3922309636260621E-06 [N]","12000.000015577903 [N]","Done"
